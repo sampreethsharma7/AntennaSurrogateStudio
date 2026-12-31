@@ -257,6 +257,6 @@ would have to be true first.
 **[Install](INSTALL.md)** · **[User Manual](USER_MANUAL.md)** ·
 **[Current limitations](docs/LIMITATIONS.md)** · **[Back to the README](README.md)**
 
-<sub>Part of <a href="README.md">Antenna Surrogate Studio</a> — source-available for noncommercial use.</sub>
+<sub>Part of <a href="README.md">Antenna Surrogate Studio</a> — open source under the Apache License 2.0.</sub>
 
 </div>
