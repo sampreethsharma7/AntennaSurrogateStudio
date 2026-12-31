@@ -1,5 +1,7 @@
 # Antenna Surrogate Studio
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840423.svg)](https://doi.org/10.5281/zenodo.25840423)
+
 **Studio Preview v0.34.3-beta.** Source-available for noncommercial use; see
 [License](#license).
 
@@ -430,11 +432,18 @@ What does and does not leave your computer is described under
 
 ## Citing
 
-If you use Antenna Surrogate Studio in research or teaching, please cite it.
-On the repository's GitHub page, select **Cite this repository** for a
-ready-made APA or BibTeX entry. The same metadata is in
-[CITATION.cff](CITATION.cff). Cite the version you used; the Studio shows it in
+If you use Antenna Surrogate Studio in research or teaching, please cite it:
+
+> Indharapu, S. S. *Antenna Surrogate Studio* [Computer software]. Zenodo.
+> <https://doi.org/10.5281/zenodo.25840423>
+
+That DOI covers every release and always resolves to the latest one. Each
+release also has its own DOI, listed on the Zenodo page; use that one, with the
+version number, when the exact version matters. The Studio shows its version in
 the sidebar.
+
+On the repository's GitHub page, **Cite this repository** gives a ready-made
+APA or BibTeX entry from [CITATION.cff](CITATION.cff).
 
 ## Repository policy
 
