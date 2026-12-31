@@ -104,6 +104,8 @@ User-facing documents are expected to describe what exists today:
 - [`USER_MANUAL.md`](USER_MANUAL.md) — page-by-page operating instructions
 - [`docs/LIMITATIONS.md`](docs/LIMITATIONS.md) — current product boundaries
 - [`CHANGELOG.md`](CHANGELOG.md) — one entry per release
+- [`CITATION.cff`](CITATION.cff) — citation metadata; its `version` and
+  `date-released` must match each release, because GitHub and Zenodo read them
 
 If a change adds a user-visible control, alters an exported artifact, or removes
 a limitation, say so in the changelog and update the affected document in the
