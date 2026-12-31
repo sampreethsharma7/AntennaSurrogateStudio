@@ -426,6 +426,7 @@ What does and does not leave your computer is described under
 
 - Setup help: [INSTALL.md](INSTALL.md)
 - User instructions: [USER_MANUAL.md](USER_MANUAL.md)
+- Questions and bug reports: [GitHub issues](https://github.com/sampreethsharma7/AntennaSurrogateStudio/issues)
 - Author: **Sai Sampreeth Indharapu**
 - Email: [sampreethsharma@gmail.com](mailto:sampreethsharma@gmail.com)
 - LinkedIn: [Sai Sampreeth Indharapu, Ph.D.](https://www.linkedin.com/in/sai-sampreeth-indharapu-ph-d-a98802110/)
@@ -445,12 +446,12 @@ the sidebar.
 On the repository's GitHub page, **Cite this repository** gives a ready-made
 APA or BibTeX entry from [CITATION.cff](CITATION.cff).
 
-## Repository policy
+## Contributing
 
-This repository is an author-maintained software release. External pull
-requests and code contributions are not accepted. For installation help or
-tester feedback, contact the author directly. Working rules for the code itself
-are in [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports, feature requests and pull requests are welcome. Open an
+[issue](https://github.com/sampreethsharma7/AntennaSurrogateStudio/issues) to
+report a problem or suggest a change. [CONTRIBUTING.md](CONTRIBUTING.md)
+explains how to propose code and the rules the test suite enforces.
 
 ## License
 

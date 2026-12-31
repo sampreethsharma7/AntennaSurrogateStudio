@@ -1,12 +1,43 @@
 # Contributing
 
-Antenna Surrogate Studio is an author-maintained release. **External pull
-requests and code contributions are not accepted.** The most useful things you
-can send are bug reports, reproduction steps and tester feedback — contact
-details are at the bottom of the [README](README.md).
+Bug reports, feature requests and pull requests are all welcome.
 
-Everything below applies to anyone working on the code directly, including the
-author and any automated tooling.
+## Reporting a problem or suggesting a feature
+
+Open an [issue](https://github.com/sampreethsharma7/AntennaSurrogateStudio/issues)
+and pick the bug-report or feature-request template. For a bug, include the
+Studio version shown in the sidebar, your operating system and Python version,
+and the steps that reproduce it. Leave out confidential geometry and data, and
+never paste an API key.
+
+## Getting help
+
+Start with [INSTALL.md](INSTALL.md) for setup and [USER_MANUAL.md](USER_MANUAL.md)
+for how each page works. If neither answers your question, open an issue.
+
+## Proposing a change
+
+1. For anything larger than a small fix, open an issue first and describe what
+   you want to change, so the approach is agreed before you write it.
+2. Fork the repository and create a branch from `main`.
+3. Make the change, following the rules in the sections below: the GUI
+   contract, the tests and the documentation.
+4. Run the suite: `python -m unittest discover -s tests`.
+5. Open a pull request against `main`. Say what the change does and how you
+   checked it. CI then runs the full suite on Windows.
+
+Leave the version number, `CHANGELOG.md` and `CITATION.cff` as they are; the
+maintainer updates them when cutting a release. Describe any user-visible
+change in the pull request so it reaches the changelog.
+
+The project has one maintainer, so a review can take a while.
+
+Contributions are accepted under the project's license. By opening a pull
+request you agree that your contribution is licensed under the
+[Apache License 2.0](LICENSE), as its section 5 describes.
+
+Everything below applies to anyone working on the code, including the author
+and any automated tooling.
 
 ## The GUI contract
 
@@ -108,6 +139,7 @@ User-facing documents are expected to describe what exists today:
   `date-released` must match each release, because GitHub and Zenodo read them
 
 If a change adds a user-visible control, alters an exported artifact, or removes
-a limitation, say so in the changelog and update the affected document in the
-same change. Historical defect registers and development stage notes do not
+a limitation, update the affected document in the same change and make sure it
+reaches the changelog: the maintainer writes the entry, and a pull request from
+anyone else says so in its description. Historical defect registers and development stage notes do not
 belong in `docs/`; they live in the commit history.
