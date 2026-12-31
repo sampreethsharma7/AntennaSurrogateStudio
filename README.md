@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840423.svg)](https://doi.org/10.5281/zenodo.25840423)
 
-**Studio Preview v0.34.3-beta.** Source-available for noncommercial use; see
+**Studio Preview v0.35.0-beta.** Open source under the Apache License 2.0; see
 [License](#license).
 
 Antenna Surrogate Studio is a local desktop application for antenna engineers
@@ -454,18 +454,20 @@ are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-Antenna Surrogate Studio is **source-available software, not open source.** The
-full source is published so you can read, audit, run and modify it, but it is
-licensed under the
-[PolyForm Noncommercial License 1.0.0](LICENSE), which does not meet the Open
-Source Definition — it restricts the field of use.
+Antenna Surrogate Studio is **open-source software**, licensed under the
+[Apache License 2.0](LICENSE).
 
-- **Permitted:** noncommercial research, teaching, study and personal use,
-  including modifying the code and publishing academic work based on it.
-- **Requires separate permission from the author:** any commercial use,
-  including use inside a for-profit organisation's product development or
-  paid services.
+- **Permitted:** using, modifying and redistributing it for any purpose,
+  including commercial work and use inside a company.
+- **Required when you redistribute it:** include a copy of the license, keep
+  the attribution in [NOTICE](NOTICE), and state any changes you made to the
+  files.
 
-If you are unsure which side of that line your work falls on, ask before you
-rely on it. Read the [LICENSE](LICENSE) for the controlling terms; this summary
-is not a substitute for it.
+The license includes a patent grant and comes with no warranty.
+
+Releases up to and including 0.34.3-beta were published under the PolyForm
+Noncommercial License 1.0.0. Those releases stay under that license; the Apache
+License applies from 0.35.0-beta onward.
+
+Read the [LICENSE](LICENSE) for the controlling terms; this summary is not a
+substitute for it.

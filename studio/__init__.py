@@ -1,3 +1,3 @@
 """Antenna Surrogate Studio."""
 
-__version__ = "0.34.3-beta"
+__version__ = "0.35.0-beta"

@@ -5,6 +5,25 @@ Notable changes to Antenna Surrogate Studio. Newest first.
 Versions before `0.34.0-beta` predate this file; their history is in the commit
 log.
 
+## [0.35.0-beta] — 2026-12-31
+
+A licensing release. The application behaves exactly as it did in 0.34.3-beta.
+
+### Changed
+
+- **The Studio is now open source under the Apache License 2.0.** It was
+  source-available under the PolyForm Noncommercial License 1.0.0, which did
+  not allow commercial use. The Apache License permits use, modification and
+  redistribution for any purpose, including inside a company. A `NOTICE` file
+  carries the attribution that redistributed copies must keep. Releases up to
+  and including 0.34.3-beta stay under the earlier license.
+
+### Added
+
+- **The Studio has a DOI.** Release 0.34.3-beta is archived on Zenodo. The
+  README shows the DOI badge and a ready-made citation, and `CITATION.cff`
+  records the DOI that covers every release, `10.5281/zenodo.25840423`.
+
 ## [0.34.3-beta] — 2026-12-31
 
 A citation-metadata release. The application behaves exactly as it did in
