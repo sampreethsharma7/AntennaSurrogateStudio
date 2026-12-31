@@ -1,0 +1,37 @@
+# Citation metadata for Antenna Surrogate Studio.
+#
+# GitHub reads this file for the "Cite this repository" button, and Zenodo reads
+# it when it archives a release. Keep `version` and `date-released` in step with
+# studio/__init__.py and CHANGELOG.md.
+cff-version: 1.2.0
+message: >-
+  If you use Antenna Surrogate Studio in your work, please cite it using the
+  metadata in this file.
+type: software
+title: Antenna Surrogate Studio
+abstract: >-
+  Antenna Surrogate Studio is a local desktop application that turns
+  electromagnetic simulation data into reusable machine-learning surrogate
+  models. It prepares and validates datasets from parameter sweeps, generates
+  Latin Hypercube samples, trains and compares Linear Regression, XGBoost and
+  Neural Network surrogates, predicts multi-output responses such as complete
+  radiation patterns, and runs surrogate-driven inverse design with
+  constraints. It also includes an experimental text-driven antenna geometry
+  builder that produces parameterised CST Studio Suite models seeded from three
+  validated antenna recipes.
+authors:
+  - family-names: Indharapu
+    given-names: Sai Sampreeth
+    orcid: "https://orcid.org/0009-0004-8459-9520"
+version: 0.34.3-beta
+date-released: "2026-12-31"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/sampreethsharma7/AntennaSurrogateStudio"
+keywords:
+  - antenna design
+  - surrogate modeling
+  - machine learning
+  - inverse design
+  - computational electromagnetics
+  - radiation pattern prediction
+  - CST Studio Suite

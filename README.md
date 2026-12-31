@@ -1,6 +1,6 @@
 # Antenna Surrogate Studio
 
-**Studio Preview v0.34.2-beta.** Source-available for noncommercial use; see
+**Studio Preview v0.34.3-beta.** Source-available for noncommercial use; see
 [License](#license).
 
 Antenna Surrogate Studio is a local desktop application for antenna engineers
@@ -427,6 +427,14 @@ What does and does not leave your computer is described under
 - Author: **Sai Sampreeth Indharapu**
 - Email: [sampreethsharma@gmail.com](mailto:sampreethsharma@gmail.com)
 - LinkedIn: [Sai Sampreeth Indharapu, Ph.D.](https://www.linkedin.com/in/sai-sampreeth-indharapu-ph-d-a98802110/)
+
+## Citing
+
+If you use Antenna Surrogate Studio in research or teaching, please cite it.
+On the repository's GitHub page, select **Cite this repository** for a
+ready-made APA or BibTeX entry. The same metadata is in
+[CITATION.cff](CITATION.cff). Cite the version you used; the Studio shows it in
+the sidebar.
 
 ## Repository policy
 

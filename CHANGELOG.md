@@ -5,6 +5,17 @@ Notable changes to Antenna Surrogate Studio. Newest first.
 Versions before `0.34.0-beta` predate this file; their history is in the commit
 log.
 
+## [0.34.3-beta] — 2026-12-31
+
+A citation-metadata release. The application behaves exactly as it did in
+0.34.2-beta.
+
+### Added
+
+- **The Studio can be cited.** A `CITATION.cff` file records the title, author,
+  version and license. GitHub's **Cite this repository** button reads it, and
+  the README has a short Citing section that points to it.
+
 ## [0.34.2-beta] — 2026-11-09
 
 A correctness and documentation release. Text-to-CAD accepts the material
