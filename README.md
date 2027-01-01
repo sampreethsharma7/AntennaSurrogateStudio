@@ -402,6 +402,7 @@ need it.
 | [Engineering Analysis Reference](docs/ENGINEERING_ANALYSIS_REFERENCE.md) | The analytical patch and dipole baselines in full, plus the evaluated geometry query |
 | [Antenna Design Agent Architecture](docs/ANTENNA_AGENT_ARCHITECTURE.md) | The extension boundary, validation ladder and per-provider decoding |
 | [Agent Benchmark v1](docs/ANTENNA_AGENT_BENCHMARK_V1.md) | The frozen, provider-neutral 30-case evaluation set used to test planner behaviour |
+| [Closed-loop validation v1](docs/CLOSED_LOOP_VALIDATION_V1.md) | The frozen case that checks inverse-designed phases against a CST simulation on the bundled sample |
 | [Deep Technical Overview](docs/TEXT_PARAMETRIC_BUILDER_DEEP_OVERVIEW.txt) | Full implementation detail and an antenna-engineering assessment |
 | [Text to Antenna CAD](TEXT_TO_CAD.md) | Showcase of the experimental builder: what it does, in pictures |
 | [Changelog](CHANGELOG.md) | What changed in each release |
